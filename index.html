@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AnslemCrypt — Web3 Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particles"></canvas>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines"></div>
+
+  <!-- HIEROGLYPH BG -->
+  <div class="hiero-bg" aria-hidden="true"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-eye">𓂀</span>
+      <span class="logo-text">ANSLEMCRYPT</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#niches" data-nav>Niches</a></li>
+      <li><a href="#experience" data-nav>Experience</a></li>
+      <li><a href="#connect" data-nav>Connect</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#niches" class="mobile-nav-link">Niches</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="#connect" class="mobile-nav-link">Connect</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="hero-tag reveal-up">
+        <span class="tag-line"></span>
+        Web3 Builder &amp; KOL
+        <span class="tag-line"></span>
+      </div>
+
+      <h1 class="hero-name reveal-up delay-1">
+        <span class="name-line">ANSLEM</span>
+        <span class="name-line accent">CRYPT</span>
+      </h1>
+
+      <div class="hero-roles reveal-up delay-2">
+        <span class="role-item" id="roleCycler">Collab Manager</span>
+      </div>
+
+      <p class="hero-desc reveal-up delay-3">
+        A Web3 pharaoh bridging communities, amplifying protocols,
+        and crafting narratives that move markets. From DeFi to NFTs — built different.
+      </p>
+
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#experience" class="btn-primary">
+          <span>View Experience</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#connect" class="btn-ghost">Connect</a>
+      </div>
+    </div>
+
+    <div class="hero-right reveal-fade delay-2">
+      <div class="pfp-wrap">
+        <div class="pfp-ring pfp-ring-outer"></div>
+        <div class="pfp-ring pfp-ring-mid"></div>
+        <div class="pfp-frame">
+          <img src="pfp.jpg" alt="AnslemCrypt" class="pfp-img" id="pfpImg" />
+          <div class="pfp-glow"></div>
+        </div>
+        <div class="pfp-badge">𓃭 WEB3 PHARAOH 𓃭</div>
+        <!-- corner runes -->
+        <span class="rune rune-tl">𓂀</span>
+        <span class="rune rune-tr">𓆣</span>
+        <span class="rune rune-bl">𓇋</span>
+        <span class="rune rune-br">𓋹</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <div class="stats-bar reveal-up">
+    <div class="stat-item">
+      <span class="stat-num" data-count="5">0</span>
+      <span class="stat-label">Projects</span>
+    </div>
+    <div class="stat-divider">𓏏</div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="3">0</span><span class="stat-num">+</span>
+      <span class="stat-label">Years Web3</span>
+    </div>
+    <div class="stat-divider">𓏏</div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="100">0</span><span class="stat-num">K+</span>
+      <span class="stat-label">Community Reach</span>
+    </div>
+    <div class="stat-divider">𓏏</div>
+    <div class="stat-item">
+      <span class="stat-num" data-count="6">0</span>
+      <span class="stat-label">Niches</span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-header reveal-up">
+        <span class="section-tag">𓂀 WHO AM I</span>
+        <h2 class="section-title">The Pharaoh of<br><em>Web3 Growth</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            I'm <strong>Anslem</strong>, a seasoned Web3 operator who has worked across the full spectrum — 
+            from leading boots-on-ground promoter teams to serving as a trusted KOL for emerging 
+            blockchain protocols.
+          </p>
+          <p>
+            My superpower is understanding communities from the inside out. I don't just promote — 
+            I embed, build trust, and create narratives that resonate with both retail holders and 
+            seasoned DeFi participants.
+          </p>
+          <p>
+            Whether it's writing compelling content for a fundraiser, managing collab pipelines, 
+            or going on-chain as an ambassador, I bring the same pharaoh-level precision 
+            and relentlessness every time.
+          </p>
+        </div>
+        <div class="about-glyphs reveal-right">
+          <div class="glyph-card">
+            <span class="glyph-big">𓆣</span>
+            <span class="glyph-label">Builder</span>
+          </div>
+          <div class="glyph-card">
+            <span class="glyph-big">𓂀</span>
+            <span class="glyph-label">Visionary</span>
+          </div>
+          <div class="glyph-card">
+            <span class="glyph-big">𓋹</span>
+            <span class="glyph-label">Connector</span>
+          </div>
+          <div class="glyph-card">
+            <span class="glyph-big">𓇋</span>
+            <span class="glyph-label">Creator</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NICHES ── -->
+  <section id="niches">
+    <div class="section-inner">
+      <div class="section-header reveal-up">
+        <span class="section-tag">𓆣 WHAT I DO</span>
+        <h2 class="section-title">Areas of<br><em>Expertise</em></h2>
+      </div>
+
+      <div class="niches-grid">
+
+        <div class="niche-card reveal-up delay-1">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="8" cy="14" r="3" fill="currentColor"/>
+              <circle cx="20" cy="14" r="3" fill="currentColor"/>
+              <path d="M11 14h6" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">Collab Manager</h3>
+          <p class="niche-desc">Building strategic partnerships and managing cross-project collaborations to expand ecosystem reach and unlock synergistic growth.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+        <div class="niche-card reveal-up delay-2">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M14 4L24 22H4L14 4Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+              <circle cx="14" cy="17" r="2" fill="currentColor"/>
+              <path d="M14 11v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">KOL</h3>
+          <p class="niche-desc">Key Opinion Leader creating genuine influence and driving quality organic attention to Web3 projects through authentic community presence.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+        <div class="niche-card reveal-up delay-3">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="8" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M9 8V6a5 5 0 0110 0v2" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="14" cy="15" r="2.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">Ambassador</h3>
+          <p class="niche-desc">Representing protocols with integrity — building trust, onboarding communities, and being the credible face that projects need in the field.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+        <div class="niche-card reveal-up delay-1">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M4 20l6-8 5 5 3-4 6 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="22" cy="8" r="3" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">Promoter</h3>
+          <p class="niche-desc">Led velvet-tier promoter squads to deliver real-world visibility and digital buzz for launches, events, and protocol activations.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+        <div class="niche-card reveal-up delay-2">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="10" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M14 8v6l4 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">Researcher</h3>
+          <p class="niche-desc">Deep-diving into tokenomics, market dynamics, and protocol mechanics to surface alpha and inform strategic decision-making.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+        <div class="niche-card reveal-up delay-3">
+          <div class="niche-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect x="4" y="6" width="16" height="3" rx="1.5" fill="currentColor"/>
+              <rect x="4" y="12" width="20" height="3" rx="1.5" fill="currentColor" opacity=".7"/>
+              <rect x="4" y="18" width="12" height="3" rx="1.5" fill="currentColor" opacity=".4"/>
+            </svg>
+          </div>
+          <h3 class="niche-name">Content Writer</h3>
+          <p class="niche-desc">Crafting sharp, compelling copy and long-form content that educates communities, converts skeptics, and builds lasting brand authority.</p>
+          <div class="niche-shimmer"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-header reveal-up">
+        <span class="section-tag">𓇋 THE JOURNEY</span>
+        <h2 class="section-title">Past<br><em>Roles</em></h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal-left delay-1">
+          <div class="tl-dot"><span>𓂀</span></div>
+          <div class="tl-content">
+            <div class="tl-company">Velvet</div>
+            <h3 class="tl-role">Lead Promoter</h3>
+            <p class="tl-desc">Led a high-performance team of promoters delivering ground-level visibility and event buzz across the Web3 space. Managed logistics, strategy, and execution from the front line.</p>
+            <div class="tl-tags"><span>Team Lead</span><span>Strategy</span><span>Events</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal-left delay-2">
+          <div class="tl-dot"><span>𓆣</span></div>
+          <div class="tl-content">
+            <div class="tl-company">Zypher</div>
+            <h3 class="tl-role">Project Ambassador</h3>
+            <p class="tl-desc">Served as the trusted face of Zypher — onboarding communities, generating authentic buzz, and championing the protocol's vision to both newcomers and veteran DeFi participants.</p>
+            <div class="tl-tags"><span>Ambassador</span><span>Community</span><span>DeFi</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal-left delay-1">
+          <div class="tl-dot"><span>𓋹</span></div>
+          <div class="tl-content">
+            <div class="tl-company">Solanium</div>
+            <h3 class="tl-role">KOL &amp; Content Creator</h3>
+            <p class="tl-desc">Acted as a Key Opinion Leader, producing high-quality content to support Solanium's fundraising projects on Solana. Created educational and promotional material that resonated deeply with the community.</p>
+            <div class="tl-tags"><span>KOL</span><span>Solana</span><span>Fundraising</span><span>Content</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal-left delay-2">
+          <div class="tl-dot"><span>𓇋</span></div>
+          <div class="tl-content">
+            <div class="tl-company">Xtrade</div>
+            <h3 class="tl-role">Brand Ambassador</h3>
+            <p class="tl-desc">Represented Xtrade's trading platform to the broader Web3 audience — driving awareness, demonstrating platform value, and expanding the user base across social channels.</p>
+            <div class="tl-tags"><span>Ambassador</span><span>Trading</span><span>Growth</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal-left delay-1">
+          <div class="tl-dot"><span>𓅓</span></div>
+          <div class="tl-content">
+            <div class="tl-company">Xpay Lab</div>
+            <h3 class="tl-role">Content Writer</h3>
+            <p class="tl-desc">Built compelling written content for Xpay Lab — from technical explainers to conversion-focused copy — helping the protocol establish a strong and credible narrative in the payments space.</p>
+            <div class="tl-tags"><span>Writing</span><span>Payments</span><span>Web3</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONNECT ── -->
+  <section id="connect">
+    <div class="section-inner">
+      <div class="section-header reveal-up">
+        <span class="section-tag">𓋹 REACH OUT</span>
+        <h2 class="section-title">Let's<br><em>Connect</em></h2>
+        <p class="connect-sub">Got a project? Need a KOL, ambassador, or collab manager? The pharaoh answers.</p>
+      </div>
+
+      <div class="socials-grid" style="grid-template-columns: repeat(2,1fr); max-width:860px;">
+
+        <a href="https://x.com/Anslemcrypt" target="_blank" rel="noopener" class="social-card reveal-up delay-1">
+          <div class="social-platform-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor">
+              <path d="M20.2 3h-3.3l-4.4 5.9L8.3 3H2l7.7 10.3L2.2 23H5.5l4.9-6.5 4.3 6.5H21l-8-10.7L20.2 3zm-2.5 18L5.2 5h2.1l12.4 16h-2z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">X (Twitter)</span>
+            <span class="social-handle">@Anslemcrypt</span>
+          </div>
+          <div class="social-arrow">→</div>
+        </a>
+
+        <a href="https://t.me/AnslemCryptPow" target="_blank" rel="noopener" class="social-card reveal-up delay-2">
+          <div class="social-platform-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor">
+              <path d="M13 2C7 2 2 7 2 13s5 11 11 11 11-5 11-11S19 2 13 2zm5.4 7.4l-2.1 9.7c-.1.7-.6.8-1.2.5l-3-2.3-1.4 1.4c-.2.2-.4.3-.7.3l.2-3.1 5.5-4.9c.2-.2 0-.3-.3-.1L7.4 15l-3-1c-.6-.2-.6-.6.2-.9l11.7-4.5c.7-.2 1.3.2 1.1.8z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">TG Portfolio</span>
+            <span class="social-handle">AnslemCryptPow</span>
+          </div>
+          <div class="social-arrow">→</div>
+        </a>
+
+        <a href="https://t.me/Anslemcrypt" target="_blank" rel="noopener" class="social-card reveal-up delay-2">
+          <div class="social-platform-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor">
+              <path d="M13 2C7 2 2 7 2 13s5 11 11 11 11-5 11-11S19 2 13 2zm5.4 7.4l-2.1 9.7c-.1.7-.6.8-1.2.5l-3-2.3-1.4 1.4c-.2.2-.4.3-.7.3l.2-3.1 5.5-4.9c.2-.2 0-.3-.3-.1L7.4 15l-3-1c-.6-.2-.6-.6.2-.9l11.7-4.5c.7-.2 1.3.2 1.1.8z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">Telegram</span>
+            <span class="social-handle">@Anslemcrypt</span>
+          </div>
+          <div class="social-arrow">→</div>
+        </a>
+
+        <a href="https://discord.com/users/anslem7615" target="_blank" rel="noopener" class="social-card reveal-up delay-3">
+          <div class="social-platform-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor">
+              <path d="M20.3 5.9A17.7 17.7 0 0016.1 5c-.2.3-.4.8-.5 1.1a16.4 16.4 0 00-4.9 0A11 11 0 0010.2 5 17.7 17.7 0 006 5.9C3.2 10 2.4 14 2.8 17.8A17.9 17.9 0 008.2 21a13 13 0 001.1-1.7 11.5 11.5 0 01-1.8-.9l.4-.3a12.7 12.7 0 0010.9 0l.5.3c-.6.3-1.2.7-1.8.9A13 13 0 0018.5 21a17.9 17.9 0 005.4-3.2c.5-4.4-.7-8.4-3.6-11.9zM10 15.3c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2c1 0 2 1 1.9 2.2 0 1.2-.8 2.2-1.9 2.2zm6.8 0c-1 0-1.9-1-1.9-2.2s.8-2.2 1.9-2.2c1 0 2 1 1.9 2.2 0 1.2-.8 2.2-1.9 2.2z"/>
+            </svg>
+          </div>
+          <div class="social-info">
+            <span class="social-platform">Discord</span>
+            <span class="social-handle">@anslem7615</span>
+          </div>
+          <div class="social-arrow">→</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-glyphs">𓂀 𓃭 𓄿 𓅓 𓆣 𓇋 𓈖 𓉐 𓊃 𓋹</div>
+    <div class="footer-name">ANSLEMCRYPT</div>
+    <p class="footer-copy">&copy; 2026 AnslemCrypt · Built for the chain · Web3 Pharaoh</p>
+    <a href="#hero" class="back-to-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
